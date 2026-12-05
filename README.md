@@ -40,3 +40,7 @@
 ```bash
 npm run deploy
 ```
+
+## Author
+
+Muhammad Qasim
