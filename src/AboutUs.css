@@ -1,0 +1,28 @@
+.about-us-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+  color: #f3f9f4;
+  text-align: start;
+}
+
+.about-us-heading {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #a5d6a7;
+}
+
+.about-us-description {
+  margin: 0;
+  font-size: 1.12rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.about-us-content {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: #e4efe6;
+}

@@ -1,0 +1,69 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --brand-green: #2e7d32;
+  --brand-green-dark: #1b5e20;
+  --brand-green-hover: #256628;
+  --brand-mint: #e8f5e9;
+  --surface-page: #f5f7f4;
+  --surface-card: #ffffff;
+  --text-primary: #1a241d;
+  --text-secondary: #4a5a4e;
+  --border-subtle: #dce5dc;
+  --focus-ring: #ffb703;
+  font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  line-height: 1.5;
+  color: var(--text-primary);
+  background-color: var(--surface-page);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  min-block-size: 100dvh;
+}
+
+#root {
+  min-block-size: 100dvh;
+}
+
+img {
+  display: block;
+  max-inline-size: 100%;
+}
+
+button {
+  font: inherit;
+}
+
+:where(a:any-link, button):focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
